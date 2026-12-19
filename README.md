@@ -1,3 +1,11 @@
+<div align="center">
+
+![Kryin Local File Hub Hero Banner](./docs/images/hero-banner.jpg)
+
+> **High-speed LAN file storage & chunked streaming transfer hub with zero-console Windows GUI and mobile sync.**
+
+</div>
+
 # KryinLocalFile 🚀
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
